@@ -20,7 +20,7 @@ jobs:
           persist-credentials: false
       # uv only installs prek here, so disable its cache (default is auto-on for
       # hosted runners, which warns about no lockfile to key on).
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v6
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v6
         with:
           enable-cache: false
       - name: Install prek
