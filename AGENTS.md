@@ -178,8 +178,7 @@ both policies are updated:
 ## Development Environment
 
 - This repo is developed on macOS, Linux, and Windows; do not assume a POSIX
-  shell. Use `gh` for PRs and issue inspection. Don't commit or push without
-  per-action approval.
+  shell. Use `gh` for PRs and issue inspection.
 - Wait on long-running work (tests, CI) via background tasks rather than polling
   loops.
 - When referencing another repo's issues in GitHub text, use the fully-qualified
