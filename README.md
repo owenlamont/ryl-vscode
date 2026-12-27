@@ -34,7 +34,10 @@ environment, the extension uses that instead (see [How ryl is located](#how-ryl-
   formatter to format on save (see [Setup](#recommended-setup)).
 - **Quick fixes.** Insert `# ryl disable-line` / `# ryl disable-file` directives
   to silence a rule for a line or file.
-- **Hover.** Hover a diagnostic to see the rule, message, and a link to its docs.
+- **Schema validation.** Check YAML against the JSON Schemas you choose (see
+  [JSON Schema validation](#json-schema-validation)).
+- **Hover.** Hover a diagnostic to see the rule, message, and a link to its docs, or
+  a key or value to see its schema title and description.
 - **Rename.** Rename a YAML anchor and its aliases together.
 
 ## Requirements
@@ -117,12 +120,12 @@ Set `ryl.configPath` to point at a specific file. See the
 [ryl configuration docs](https://github.com/owenlamont/ryl) for the rules and
 options.
 
-## Coexistence with the Red Hat YAML extension
+## JSON Schema validation
 
-ryl is a linter and formatter, so it sits alongside the
-[Red Hat YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
-rather than replacing it: ryl owns lint and fix, Red Hat owns schema validation,
-completion, and hover for schema-backed keys.
+ryl validates YAML against the JSON Schemas you choose in its
+[`schema` rule](https://ryl-docs.pages.dev/rules/schema/), and hovering a key or value
+shows its schema title and description. ryl does not offer completion, or look up
+schemas by file name in a catalog such as SchemaStore.
 
 ## Contributing
 
