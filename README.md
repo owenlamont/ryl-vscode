@@ -34,7 +34,10 @@ environment, the extension uses that instead (see [How ryl is located](#how-ryl-
   formatter to format on save (see [Setup](#recommended-setup)).
 - **Quick fixes.** Insert `# ryl disable-line` / `# ryl disable-file` directives
   to silence a rule for a line or file.
-- **Hover.** Hover a diagnostic to see the rule, message, and a link to its docs.
+- **Schema validation.** Check YAML against the JSON Schemas you choose (see
+  [JSON Schema validation](#json-schema-validation)).
+- **Hover.** Hover a diagnostic to see the rule, message, and a link to its docs, or
+  a key or value to see its schema title and description.
 - **Rename.** Rename a YAML anchor and its aliases together.
 
 ## Requirements
