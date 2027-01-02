@@ -1,11 +1,11 @@
 {
-  "version": "0.31.0",
+  "version": "0.32.0",
   "assets": {
-    "ryl-aarch64-apple-darwin.tar.gz": "1462da2d9eab8ed00b95dcc414c2dea8548e6848946c1e3357ec420c2e89d45a",
-    "ryl-aarch64-pc-windows-msvc.zip": "ce7ac4f4f34f721078ca3a05eda8e4619b0b608f58b06b444315731551e538cb",
-    "ryl-aarch64-unknown-linux-musl.tar.gz": "5835c5021e8bcd01fdbc279ae8e1bb33062f32d4f52b69a5ab58d99fb0c04fa3",
-    "ryl-armv7-unknown-linux-gnueabihf.tar.gz": "30de1513e35999f75aa6d68932365ecaa02ca607c6792a2e2b2a289a52784b92",
-    "ryl-x86_64-pc-windows-msvc.zip": "8fead1f2cbbaea111def83d70a7e1bd98790cacbe968f3cf8676891c6382dfa4",
-    "ryl-x86_64-unknown-linux-musl.tar.gz": "4634fe2b986b3b22f39e5cc4f5f2c5e00bb2af4c4861aa0c0a5c721da51149f0"
+    "ryl-aarch64-apple-darwin.tar.gz": "19ccd4a039df962cf388a673bfa9a3686cce47c9c9b951a4212c31d8170f9600",
+    "ryl-aarch64-pc-windows-msvc.zip": "a65576d025584bc0d294f937c6c0c50cda7a3a5580aba3128e4d1a765586c219",
+    "ryl-aarch64-unknown-linux-musl.tar.gz": "ad2c0df2e96cde523b726a3b72ef86f097d6ac956c2708646a61a09f0f8d0313",
+    "ryl-armv7-unknown-linux-gnueabihf.tar.gz": "a9fd948433d75340cc4b40c9f75bd56a04b3af4825c5121e2c6d87935209eaf1",
+    "ryl-x86_64-pc-windows-msvc.zip": "e56fc06839ca4b0ed0f318a680ab1c059f036f7943b9f216d0fc5119058a2a07",
+    "ryl-x86_64-unknown-linux-musl.tar.gz": "360a2e6b5d7e2c35344c176f9adcc22eaa503ee362ec96c6999acd32222ac70a"
   }
 }
